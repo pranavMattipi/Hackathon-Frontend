@@ -4,6 +4,7 @@ import Home from "./pages/Home";
 import Dashboard from "./pages/Dashboard";
 import CountryDashboard from "./pages/CountryDashboard";
 import DiseaseDashboard from "./pages/DiseaseDashboard";
+import NewsPage from "./pages/NewsPage";
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Route path="/country/:country" element={<CountryDashboard />} />
         <Route path="/disease/:disease" element={<DiseaseDashboard />} />
         <Route path="/disease" element={<DiseaseDashboard />} /> {/* Global disease view */}
+        <Route path="/news" element={<NewsPage />} />
       </Routes>
     </div>
   );

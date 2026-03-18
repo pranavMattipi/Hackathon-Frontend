@@ -8,6 +8,7 @@ export default function Navbar() {
       <div className="space-x-4">
         <Link to="/">Home</Link>
         <Link to="/dashboard">Dashboard</Link>
+        <Link to="/news">Latest News</Link>
       </div>
     </nav>
   );
